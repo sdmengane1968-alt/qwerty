@@ -1,0 +1,5 @@
+Flask>=2.0
+twilio>=7.0
+python-dotenv>=0.20
+requests>=2.0
+firebase-admin>=7.0

@@ -1,0 +1,8 @@
+full_name,parent_phone,photo_url,parent_device_token
+Swapnil Mengane,7767901787,"C:\Users\HP\Downloads\Swapnil.jpg",fcm_token_xyz123
+John Doe,9876543210,https://example.com/john.jpg,fcm_token_abc123
+Jane Smith,9876543211,https://example.com/jane.jpg,fcm_token_def456
+Amit Patel,9876543212,,fcm_token_ghi789
+Priya Sharma,9876543213,https://example.com/priya.jpg,
+Rahul Kumar,9876543214,,
+Sneha Gupta,9876543215,https://example.com/sneha.jpg,fcm_token_mno345
